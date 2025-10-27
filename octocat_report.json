@@ -1,0 +1,48 @@
+{
+  "query": {
+    "name": null,
+    "username": "octocat",
+    "email": "octocat@github.com"
+  },
+  "profiles": {
+    "github": {
+      "exists": true,
+      "url": "https://github.com/octocat"
+    },
+    "twitter": {
+      "exists": false,
+      "url": "https://twitter.com/octocat",
+      "status_code": 403
+    },
+    "instagram": {
+      "exists": true,
+      "url": "https://www.instagram.com/octocat"
+    },
+    "facebook": {
+      "exists": true,
+      "url": "https://www.facebook.com/octocat"
+    },
+    "linkedin": {
+      "exists": false,
+      "url": "https://www.linkedin.com/in/octocat",
+      "status_code": 405
+    },
+    "reddit": {
+      "exists": true,
+      "url": "https://www.reddit.com/user/octocat"
+    },
+    "medium": {
+      "exists": false,
+      "error": "HTTPSConnectionPool(host='medium.com', port=443): Max retries exceeded with url: /@octocat (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000289DE812350>, 'Connection to medium.com timed out. (connect timeout=8)'))",
+      "url": "https://medium.com/@octocat"
+    }
+  },
+  "gravatar": {
+    "exists": true,
+    "profile_url": "https://www.gravatar.com/avatar/7194e8d48fa1d2b689f99443b767316c"
+  },
+  "crtsh": {
+    "ok": true,
+    "data": []
+  }
+}

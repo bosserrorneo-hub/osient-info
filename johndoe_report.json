@@ -1,0 +1,48 @@
+{
+  "query": {
+    "name": "John Doe",
+    "username": "johndoe",
+    "email": "john@example.com"
+  },
+  "profiles": {
+    "github": {
+      "exists": true,
+      "url": "https://github.com/johndoe"
+    },
+    "twitter": {
+      "exists": false,
+      "url": "https://twitter.com/johndoe",
+      "status_code": 403
+    },
+    "instagram": {
+      "exists": true,
+      "url": "https://www.instagram.com/johndoe"
+    },
+    "facebook": {
+      "exists": true,
+      "url": "https://www.facebook.com/johndoe"
+    },
+    "linkedin": {
+      "exists": false,
+      "url": "https://www.linkedin.com/in/johndoe",
+      "status_code": 405
+    },
+    "reddit": {
+      "exists": true,
+      "url": "https://www.reddit.com/user/johndoe"
+    },
+    "medium": {
+      "exists": false,
+      "error": "HTTPSConnectionPool(host='medium.com', port=443): Max retries exceeded with url: /@johndoe (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000029CE8612490>, 'Connection to medium.com timed out. (connect timeout=8)'))",
+      "url": "https://medium.com/@johndoe"
+    }
+  },
+  "gravatar": {
+    "exists": false,
+    "status_code": 404
+  },
+  "crtsh": {
+    "ok": true,
+    "data": []
+  }
+}

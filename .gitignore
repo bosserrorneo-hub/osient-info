@@ -1,14 +1,2 @@
-# Test Complete ignore files: https://support.smartbear.com/viewarticle/68002/
-
-# Tester-specific Settings
-*.tcCFGExtender
-*.tcLS
-
-# Type library declarations
-*.tlb
-
-# Log files
-*.tcLogs
-
-# Backup files
-*.bak
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
